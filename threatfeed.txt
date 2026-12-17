@@ -3488,3 +3488,4 @@ tiny-paper-a23c.indhudar.workers.dev
 vupm.ekimini.com/11/SOft
 mmalbionquoting.manus.space
 manus.space
+*.manus.space
